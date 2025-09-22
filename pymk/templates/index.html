@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}Главная страница{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <div class="hero-content">
+        <h1></h1>
+        <p></p>
+        <div class="hero-buttons">
+            <a href="{{ url_for('register') }}" class="btn btn-primary">Регистрация</a>
+            <a href="{{ url_for('login') }}" class="btn btn-secondary">Вход</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

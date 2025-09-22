@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}Личный кабинет{% endblock %}
+
+{% block content %}
+<div class="dashboard">
+    <h2>Добро пожаловать, {{ user.username }}!</h2>
+    <div class="user-info">
+        <p><strong>Email:</strong> {{ user.email }}</p>
+        <p><strong>Дата регистрации:</strong> {{ user.created_at.strftime('%d.%m.%Y %H:%M') }}</p>
+    </div>
+    <div class="dashboard-actions">
+        <a href="{{ url_for('logout') }}" class="btn btn-danger">Выйти</a>
+    </div>
+</div>
+{% endblock %}
